@@ -1,0 +1,1 @@
+[MorseCore](https://github.com/mustafamertakceylan/MorseCore) · [İndir / Download](https://github.com/mustafamertakceylan/MorseCore/releases/tag/v0.7.5) · [Hata bildir / Report an issue](https://github.com/mustafamertakceylan/MorseCore/issues) · [Apache 2.0](https://github.com/mustafamertakceylan/MorseCore/blob/main/LICENSE)
